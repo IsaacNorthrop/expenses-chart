@@ -1,6 +1,5 @@
 import Chart from '@/app/components/chart'
 
-
 export default function ChartBox() {
   return (
     <div className="flex flex-col bg-white rounded-lg text-[#382314] p-6">
@@ -16,11 +15,11 @@ export default function ChartBox() {
           </p>
           <div className="flex flex-row justify-between pt-2">
             <p className="text-5xl font-semibold">
-              $888
+              $478.33
             </p>
             <div className="flex flex-col">
               <p className="font-semibold">
-                +8.8%
+                +2.4%
               </p>
               <p className="text-[#93867B]">
                 from last month
