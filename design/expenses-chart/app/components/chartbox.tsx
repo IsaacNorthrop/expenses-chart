@@ -10,18 +10,18 @@ export default function ChartBox() {
           <Chart/>
         </div>
         <div>
-          <p className="text-[#93867B]">
+          <p className="text-[#93867B] max-lg:text-xs">
             Total this month
           </p>
-          <div className="flex flex-row justify-between pt-2">
-            <p className="text-5xl font-semibold">
+          <div className="flex flex-row justify-between pt-2 max-lg:pt-1">
+            <p className="text-5xl max-lg:text-2xl font-semibold">
               $478.33
             </p>
             <div className="flex flex-col">
               <p className="font-semibold">
                 +2.4%
               </p>
-              <p className="text-[#93867B]">
+              <p className="text-[#93867B] max-lg:text-xs">
                 from last month
               </p>
             </div>
