@@ -9,6 +9,7 @@ export default function ChartBox() {
         <div>
           <Chart/>
         </div>
+        <hr className="my-4 border-[#F9ECE2]" />
         <div>
           <p className="text-[#93867B] max-lg:text-xs">
             Total this month
