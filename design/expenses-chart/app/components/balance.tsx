@@ -1,11 +1,11 @@
 export default function Balance() {
   return (
     <div className="flex items-center bg-[#EC775F] rounded-lg text-white p-6 justify-between">
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-col gap-1">
           <p>
-            Balance
+            My Balance
           </p>
-          <h1 className="text-2xl font-medium">
+          <h1 className="text-2xl font-semibold">
             $888
           </h1>
         </div>
