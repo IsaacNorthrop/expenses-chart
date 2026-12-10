@@ -1,6 +1,6 @@
 export default function Balance() {
   return (
-    <div className="flex items-center bg-[#EC775F] rounded-lg text-white p-8 justify-between">
+    <div className="flex items-center bg-[#EC775F] rounded-lg text-white p-6 justify-between">
         <div className="flex flex-col gap-2">
           <p>
             Balance
